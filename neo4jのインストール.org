@@ -11,7 +11,9 @@ Default locale: ja_JP, platform encoding: UTF-8
 OS name: "mac os x", version: "10.13.6", arch: "x86_64", family: "mac"
 $
 
-=$export MAVEN_OPTS="-Xmx512m"=
+=$export MAVEN_OPTS=[-Xmx512m]=
+
+→　「」は””
 
 =$git clone https://github.com/neo4j/neo4j.git=
 
