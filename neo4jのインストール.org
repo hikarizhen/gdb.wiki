@@ -1,0 +1,55 @@
+* Macでのインストール試し
+
+=$brew install maven=
+
+$mvn -version
+
+Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)
+Maven home: /usr/local/Cellar/maven/3.6.3_1/libexec
+Java version: 15.0.1, vendor: N/A, runtime: /usr/local/Cellar/openjdk/15.0.1/libexec/openjdk.jdk/Contents/Home
+Default locale: ja_JP, platform encoding: UTF-8
+OS name: "mac os x", version: "10.13.6", arch: "x86_64", family: "mac"
+$
+
+=$export MAVEN_OPTS="-Xmx512m"=
+
+=$git clone https://github.com/neo4j/neo4j.git=
+
+
+■「open files」確認
+最小限は40Kです。
+
+=$ ulimit -n=
+
+256
+
+■とりあえず、ビルドしてみる
+
+=$ mvn clean install=
+
+Downloading from central: https://repo.maven.apache.org/maven2/fr/jcgay/maven/maven-profiler/2.4/maven-profiler-2.4.pom
+
+[WARNING] Failed to read extensions descriptor /Users/jinghuizhen/project/gdb/neo4j/.mvn/extensions.xml: Plugin 
+
+fr.jcgay.maven:maven-profiler:2.4 or one of its dependencies could not be resolved: Failed to read artifact descriptor for
+
+fr.jcgay.maven:maven-profiler:jar:2.4
+
+[INFO] Scanning for projects...
+
+略
+
+[INFO] ------------------------------------------------------------------------
+
+[INFO] Reactor Build Order:
+
+[INFO] ------------------------------------------------------------------------
+
+[INFO] Reactor Summary for Neo4j 4.2.0-SNAPSHOT:
+
+[INFO] 
+
+[INFO] Neo4j - Build resources ............................ FAILURE [  0.025 s]
+
+[ERROR] Plugin org.apache.maven.plugins:maven-clean-plugin:2.5 or one of its dependencies could not be resolved: Failed to read artifact descriptor for org.apache.maven.plugins:maven-clean-plugin:jar:2.5: Could not transfer artifact org.apache.maven.plugins:maven-clean-plugin:pom:2.5 from/to central (https://repo.maven.apache.org/maven2): Transfer failed for https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.pom: Unknown host repo.maven.apache.org -> [Help 1]
+
