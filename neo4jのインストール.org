@@ -56,43 +56,9 @@ fr.jcgay.maven:maven-profiler:jar:2.4
 [ERROR] Plugin org.apache.maven.plugins:maven-clean-plugin:2.5 or one of its dependencies could not be resolved: Failed to read artifact descriptor for org.apache.maven.plugins:maven-clean-plugin:jar:2.5: Could not transfer artifact org.apache.maven.plugins:maven-clean-plugin:pom:2.5 from/to central (https://repo.maven.apache.org/maven2): Transfer failed for https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.pom: Unknown host repo.maven.apache.org -> [Help 1]
 
 
-再度コンパイル
+■再度コンパイル
 
-[INFO] Reactor Summary for Neo4j 4.2.0-SNAPSHOT:
-[INFO] 
-[INFO] Neo4j - Build resources ............................ SUCCESS [ 50.734 s]
-
-[INFO] Neo4j .............................................. SUCCESS [01:25 min]
-
-[INFO] Neo4j - Annotation processors ...................... SUCCESS [ 54.806 s]
-
-[INFO] Zstandard .......................................... SUCCESS [  1.635 s]
-
-[INFO] Neo4j - Common ..................................... SUCCESS [ 19.604 s]
-
-[INFO] Neo4j - Unsafe Access .............................. SUCCESS [  4.898 s]
-
-[INFO] Neo4j - Native ..................................... SUCCESS [  3.108 s]
-
-[INFO] Neo4j - Concurrent ................................. SUCCESS [  6.898 s]
-
-[INFO] Neo4j - IO ......................................... SUCCESS [ 10.824 s]
-
-[INFO] Neo4j - Token API .................................. SUCCESS [  5.427 s]
-
-[INFO] Neo4j - Locking .................................... SUCCESS [  3.093 s]
-
-[INFO] Neo4j - Resource interface ......................... SUCCESS [  0.873 s]
-
-[INFO] Neo4j - Collections ................................ SUCCESS [  8.504 s]
-
-[INFO] Neo4j - Graph Database API ......................... FAILURE [  1.348 s]
-
-[INFO] Neo4j - Exceptions ................................. SKIPPED
-
-[INFO] Neo4j - Value ...................................... SKIPPED
-
-[INFO] ------------------------------------------------------------------------
+[[https://github.com/hikarizhen/resource/blob/main/gdb/gdb_complie1.png]]
 
 [INFO] BUILD FAILURE
 
