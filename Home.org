@@ -1,5 +1,5 @@
-Welcome to the graph database learning wiki!
+* Welcome to the graph database learning wiki!
 
-*オンライントレニング
+** オンライントレニング
 
 https://neo4j.com/graphacademy/online-training/
