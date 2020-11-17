@@ -61,39 +61,73 @@ fr.jcgay.maven:maven-profiler:jar:2.4
 [INFO] Reactor Summary for Neo4j 4.2.0-SNAPSHOT:
 [INFO] 
 [INFO] Neo4j - Build resources ............................ SUCCESS [ 50.734 s]
+
 [INFO] Neo4j .............................................. SUCCESS [01:25 min]
+
 [INFO] Neo4j - Annotation processors ...................... SUCCESS [ 54.806 s]
+
 [INFO] Zstandard .......................................... SUCCESS [  1.635 s]
+
 [INFO] Neo4j - Common ..................................... SUCCESS [ 19.604 s]
+
 [INFO] Neo4j - Unsafe Access .............................. SUCCESS [  4.898 s]
+
 [INFO] Neo4j - Native ..................................... SUCCESS [  3.108 s]
+
 [INFO] Neo4j - Concurrent ................................. SUCCESS [  6.898 s]
+
 [INFO] Neo4j - IO ......................................... SUCCESS [ 10.824 s]
+
 [INFO] Neo4j - Token API .................................. SUCCESS [  5.427 s]
+
 [INFO] Neo4j - Locking .................................... SUCCESS [  3.093 s]
+
 [INFO] Neo4j - Resource interface ......................... SUCCESS [  0.873 s]
+
 [INFO] Neo4j - Collections ................................ SUCCESS [  8.504 s]
+
 [INFO] Neo4j - Graph Database API ......................... FAILURE [  1.348 s]
+
 [INFO] Neo4j - Exceptions ................................. SKIPPED
+
 [INFO] Neo4j - Value ...................................... SKIPPED
 
 [INFO] ------------------------------------------------------------------------
+
 [INFO] BUILD FAILURE
+
 [INFO] ------------------------------------------------------------------------
+
 [INFO] Total time:  04:18 min
+
 [INFO] Finished at: 2020-11-17T10:24:04+09:00
+
 [INFO] ------------------------------------------------------------------------
+
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project neo4j-graphdb-api: Compilation failure
+
 [ERROR] Public API signature mismatch. The generated signature, /Users/jinghuizhen/project/gdb/neo4j/community/graphdb-api/target/classes/META-INF/PublicApi.txt, does not match the old signature in /Users/jinghuizhen/project/gdb/neo4j/community/graphdb-api/PublicApi.txt.
+
 [ERROR]   Specify `-Doverwrite` to maven to replace it. Changed public elements, compared to the committed PublicApi.txt:
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterable<T extends java.lang.Object> public abstract interface implements java.lang.Iterable<T>
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterator<T>::stream() java.util.stream.Stream<T> public default
+
 [ERROR]   -org.neo4j.graphdb.Resource::close() void public abstract
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterable<T>::stream() java.util.stream.Stream<T> public default
+
 [ERROR]   -org.neo4j.graphdb.Resource::EMPTY org.neo4j.graphdb.Resource public static final
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterator<T>::<R extends java.lang.Object>map(java.util.function.Function<T,R>) org.neo4j.graphdb.ResourceIterator<R> public default
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterable<T>::iterator() org.neo4j.graphdb.ResourceIterator<T> public abstract
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterator<T extends java.lang.Object> public abstract interface implements java.util.Iterator<T>, org.neo4j.graphdb.Resource
+
 [ERROR]   -org.neo4j.graphdb.ResourceIterator<T>::close() void public abstract
+
 [ERROR]   -org.neo4j.graphdb.Resource public abstract interface implements java.lang.AutoCloseable
+
 [ERROR] 
