@@ -118,17 +118,17 @@ MovieとPersonの関係を定義する。
 
 =CREATE=
 
-=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrix),=
+=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrix)=
 
-=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrix),=
+=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrix)=
 
-=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrix),=
+=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrix)=
 
-=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrix),=
+=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrix)=
 
-=(LillyW)-[:DIRECTED]->(TheMatrix),=
+=(LillyW)-[:DIRECTED]->(TheMatrix)=
 
-=(LanaW)-[:DIRECTED]->(TheMatrix),=
+=(LanaW)-[:DIRECTED]->(TheMatrix)=
 
 =(JoelS)-[:PRODUCED]->(TheMatrix)=
 
@@ -143,17 +143,17 @@ MovieとPersonの関係を定義する。
 
 =CREATE=
 
-=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrixReloaded),=
+=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrixReloaded)=
 
-=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrixReloaded),=
+=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrixReloaded)=
 
-=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrixReloaded),=
+=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrixReloaded)=
 
-=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrixReloaded),=
+=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrixReloaded)=
 
-=(LillyW)-[:DIRECTED]->(TheMatrixReloaded),=
+=(LillyW)-[:DIRECTED]->(TheMatrixReloaded)=
 
-=(LanaW)-[:DIRECTED]->(TheMatrixReloaded),=
+=(LanaW)-[:DIRECTED]->(TheMatrixReloaded)=
 
 =(JoelS)-[:PRODUCED]->(TheMatrixReloaded)=
 
