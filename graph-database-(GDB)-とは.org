@@ -11,6 +11,8 @@ GraphDatabaseはノード、エッジ、プロパティを使用したセマン�
 
 ■　セマンティッククエリ（ semantic queries ）
 
+[[https://github.com/hikarizhen/resource/blob/main/gdb/semantics.png]]
+
 セマンティッククエリは、連想的および文脈的性質のクエリと分析を可能にします。
  セマンティッククエリを使用すると、データに含まれる構文、セマンティック、および構造情報に基づいて、明示的および暗黙的に派生した情報を取得できます。
 
@@ -37,6 +39,8 @@ Twitter、Lineなどソーシャルネットワーキングサービス（SNS)
 例えば：Legis-Graph　プロジェクト
 
 下記の図の通り、データモデルは豊富です。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/Legis-Graph.png]]
 
 人間関係、企業関係分析などに役に立つ
 
