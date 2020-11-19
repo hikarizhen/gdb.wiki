@@ -116,21 +116,21 @@ MovieとPersonの関係を定義する。
 
 「PRODUCED」　Movieのプロデューサーは誰ですか。
 
-CREATE
+=CREATE=
 
-(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrix),
+=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrix),=
 
-(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrix),
+=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrix),=
 
-(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrix),
+=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrix),=
 
-(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrix),
+=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrix),=
 
-(LillyW)-[:DIRECTED]->(TheMatrix),
+=(LillyW)-[:DIRECTED]->(TheMatrix),=
 
-(LanaW)-[:DIRECTED]->(TheMatrix),
+=(LanaW)-[:DIRECTED]->(TheMatrix),=
 
-(JoelS)-[:PRODUCED]->(TheMatrix)
+=(JoelS)-[:PRODUCED]->(TheMatrix)=
 
 
 =CREATE (Emil:Person {name:"Emil Eifrem", born:1978})=
@@ -141,21 +141,21 @@ CREATE
 
 =CREATE (TheMatrixReloaded:Movie {title:'The Matrix Reloaded', released:2003, tagline:'Free your mind'})=
 
-=CREATE
+=CREATE=
 
-(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrixReloaded),
+=(Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrixReloaded),=
 
-(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrixReloaded),
+=(Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrixReloaded),=
 
-(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrixReloaded),
+=(Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrixReloaded),=
 
-(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrixReloaded),
+=(Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrixReloaded),=
 
-(LillyW)-[:DIRECTED]->(TheMatrixReloaded),
+=(LillyW)-[:DIRECTED]->(TheMatrixReloaded),=
 
-(LanaW)-[:DIRECTED]->(TheMatrixReloaded),
+=(LanaW)-[:DIRECTED]->(TheMatrixReloaded),=
 
-(JoelS)-[:PRODUCED]->(TheMatrixReloaded)=
+=(JoelS)-[:PRODUCED]->(TheMatrixReloaded)=
 
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/create_movies.png]]
