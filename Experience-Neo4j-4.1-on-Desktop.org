@@ -63,6 +63,19 @@ Neo4jを閉じて再起動する。
 
 * データ操作
 
+グラフデータベースは、概念的に表示されたデータを表します。 これは、データをノードに転送し、その関係をエッジに転送することによって実現されます。
+
+ノード　別名バーテックス(Vertex)、頂点。点や丸で表現されるエンティティー。
+
+エッジ　別名リレーションシップ、辺。
+
+　　　　　ノード間の関係性を表す。
+
+プロバティ　別名、属性。ノードとエッジにおける属性情報。
+
+　　　データはkey／value形式で保持される。
+
+
 サンプルデータを利用して様子を見ましょう。
 
 データベースを作成する。
@@ -73,11 +86,11 @@ Neo4jを閉じて再起動する。
 
 サンプルデータ
 
-Movieオブジェクト：
+■Movie　ノード：
 
 =CREATE (TheMatrix:Movie {title:'The Matrix', released:1999, tagline:'Welcome to the Real World'})=
 
-Personオブジェクト
+■Person　ノード：
 
 =CREATE (Keanu:Person {name:'Keanu Reeves', born:1964})=
 
@@ -161,6 +174,10 @@ CREATE
 * Cypher Query Language
 
 Cypher is Neo4j’s graph query language that allows users to store and retrieve data from the graph database.
+
+参照URL
+
+https://neo4j.com/developer/cypher/
 
 
 友達の友達の名前を検索する					
