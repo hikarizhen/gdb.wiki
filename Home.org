@@ -1,5 +1,66 @@
 * Welcome to the graph database learning wiki!
 
+** graph database (GDB) とは
+
+a graph database (GDB) is a database that uses graph structures for semantic queries with nodes, edges, and properties to represent and store data。
+
+GraphDatabaseはノード、エッジ、プロパティを使用したセマンティッククエリのグラフ構造を使用してデータを表現および保存するデータベースです。
+
+グラフは，実体のある情報を節点，実体同士の関係を辺で表現することができ，ソーシャルネットワーク や地理情報，Web 文書間リンク情報などのような関係データを表現することができる．
+
+
+■　セマンティッククエリ（ semantic queries ）
+
+セマンティッククエリは、連想的および文脈的性質のクエリと分析を可能にします。
+ セマンティッククエリを使用すると、データに含まれる構文、セマンティック、および構造情報に基づいて、明示的および暗黙的に派生した情報を取得できます。
+
+** なぜGraphDatabaseは必要ですか
+
+近年の電子商取引（以下，EC）サイトやソーシャルネット ワーキングサービス（以下，SNS）の普及により，企業が保有 するデータは巨大で複雑になってきており，グラフデータとして管理する方が妥当な現状にある．
+
+このような巨大で複雑なグラフデー タに対する高速な問合せや効率的な分析への需要が高まっているため，多くのグラフデータベースシステム（以下，GDB）が 開発されている。
+
+データの構造はリレーショナルではなく、ネットワーク状となっている場合　	
+		
+膨大なデータから　検索を起点にした関連情報を芋づる式にリアルタイムに取り出す。
+
+例えば
+
+Twitter、Lineなどソーシャルネットワーキングサービス（SNS)	
+				
+乗り換え案内	
+		
+買い物ガイドライン
+
+** 例　Legis-Graph
+
+例えば：Legis-Graph　プロジェクト
+
+下記の図の通り、データモデルは豊富です。
+
+人間関係、企業関係分析などに役に立つ
+
+議会での立法者、委員会、法案の行動に関するかなりの情報を収集します。 
+
+現在含まれているプロパティに関する情報は、こちらから入手できます。
+
+サンプル：
+
+https://www.lyonwj.com/2015/09/20/legis-graph-congressional-data-using-neo4j/
+
+
+
+** 主流なGraphDatabase製品
+
+Amazon Neptune
+
+　　　https://aws.amazon.com/jp/neptune/
+
+Neo4j
+
+　　　https://neo4j.com/
+
+
 ** オンライントレニング
 
 https://neo4j.com/graphacademy/online-training/
