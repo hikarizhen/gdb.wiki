@@ -221,7 +221,7 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 
 テキスト視線から見る
 
-[[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld_text.png.png]]
+[[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld_text.png]]
 
 
 ** Basic Queries
