@@ -49,6 +49,17 @@ https://neo4j.com/download/
 
 エラー対応：
 
+何回目起動してみることがありますので、「キー」を設定した後、GraphDatabaseは起動できないことがあります。
+
+ログの箇所は下記のようです。
+
+C:\Users\{user}\AppData\Local\Neo4j\Relate\Data\dbmss\dbms-cca3e480-4c7b-4b4e-99a6-caae050e5d09\logs
+
+=Caused by: org.neo4j.kernel.internal.locker.FileLockException: Lock file has been locked by another process=
+
+解決方法：
+
+Neo4jを閉じて再起動する。
 
 * データ操作
 
@@ -69,11 +80,17 @@ Movieオブジェクト：
 Personオブジェクト
 
 =CREATE (Keanu:Person {name:'Keanu Reeves', born:1964})=
+
 =CREATE (Carrie:Person {name:'Carrie-Anne Moss', born:1967})=
+
 =CREATE (Laurence:Person {name:'Laurence Fishburne', born:1961})=
+
 =CREATE (Hugo:Person {name:'Hugo Weaving', born:1960})=
+
 =CREATE (LillyW:Person {name:'Lilly Wachowski', born:1967})=
+
 =CREATE (LanaW:Person {name:'Lana Wachowski', born:1965})=
+
 =CREATE (JoelS:Person {name:'Joel Silver', born:1952})=
 
 MovieとPersonの関係を定義する。
@@ -86,28 +103,45 @@ MovieとPersonの関係を定義する。
 
 「PRODUCED」　Movieのプロデューサーは誰ですか。
 
-=CREATE
+CREATE
+
 (Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrix),
+
 (Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrix),
+
 (Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrix),
+
 (Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrix),
+
 (LillyW)-[:DIRECTED]->(TheMatrix),
+
 (LanaW)-[:DIRECTED]->(TheMatrix),
-(JoelS)-[:PRODUCED]->(TheMatrix)=
+
+(JoelS)-[:PRODUCED]->(TheMatrix)
+
 
 =CREATE (Emil:Person {name:"Emil Eifrem", born:1978})=
+
 =CREATE (Emil)-[:ACTED_IN {roles:["Emil"]}]->(TheMatrix)=
 
 データ２
 
 =CREATE (TheMatrixReloaded:Movie {title:'The Matrix Reloaded', released:2003, tagline:'Free your mind'})=
+
 =CREATE
+
 (Keanu)-[:ACTED_IN {roles:['Neo']}]->(TheMatrixReloaded),
+
 (Carrie)-[:ACTED_IN {roles:['Trinity']}]->(TheMatrixReloaded),
+
 (Laurence)-[:ACTED_IN {roles:['Morpheus']}]->(TheMatrixReloaded),
+
 (Hugo)-[:ACTED_IN {roles:['Agent Smith']}]->(TheMatrixReloaded),
+
 (LillyW)-[:DIRECTED]->(TheMatrixReloaded),
+
 (LanaW)-[:DIRECTED]->(TheMatrixReloaded),
+
 (JoelS)-[:PRODUCED]->(TheMatrixReloaded)=
 
 
@@ -124,6 +158,32 @@ MovieとPersonの関係を定義する。
 [[https://github.com/hikarizhen/resource/blob/main/gdb/person_emil_node.png]]
 
 
+* Cypher Query Language
+
+Cypher is Neo4j’s graph query language that allows users to store and retrieve data from the graph database.
 
 
+友達の友達の名前を検索する					
+					
+RDB
+
+SELECT p2.person_name 
+
+FROM people p1 	
+
+JOIN friend ON (p1.person_id = friend.person_id)
+
+JOIN people p2 ON (p2.person_id = friend.friend_id)	
+
+WHERE p1.person_name = 'Jack';					
+					
+					
+					
+GDB			
+
+MATCH (p1:person)-[:FRIEND-WITH]-(p2:person)
+
+WHERE p1.name = "Jack"		
+			
+RETURN p2.name	
 
