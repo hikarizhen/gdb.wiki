@@ -204,3 +204,67 @@ WHERE p1.name = "Jack"
 			
 RETURN p2.name	
 
+** Cypher Query Language Sample
+[[https://github.com/hikarizhen/resource/blob/main/gdb/open_neo4j_browser.png]]
+
+Neo4jのブラウザでデータの中身は見える、なおサンプルがありますのでぜひ勉強してください。
+
+** HelloWorld
+
+=CREATE (database:Database {name:"Neo4j"})-[r:SAYS]->(message:Message {name:"Hello World!"}) RETURN database, message, r=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld.png]]
+
+テーブル視線から見る
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld_tables.png]]
+
+テキスト視線から見る
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld_text.png.png]]
+
+
+** Basic Queries
+*** Get some data
+任意データを検索してみる。
+
+=MATCH (n1)-[r]->(n2) RETURN r, n1, n2 LIMIT 25=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data.png]]
+
+検索条件をつく
+
+=MATCH (n1)-[r]->(n2) WHERE n1.name = "Carrie-Anne Moss" RETURN r, n1, n2 LIMIT 25=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data_with.png]]
+
+** Data Profiling
+*** Count all nodes
+
+=MATCH (n) RETURN count(n)=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/query_count_data.png]]
+
+検索条件をつく
+[[https://github.com/hikarizhen/resource/blob/main/gdb/query_count_data_with.png]]
+
+*** Count all relationships
+=CALL db.relationshipTypes()=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/db_relationship_types.png]]
+
+*** List node labels
+
+=CALL db.labels()=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/db_labels.png]]
+
+*** List relationship tpes
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/db_relationship_types.png]]
+
+*** What is related, and how
+[[https://github.com/hikarizhen/resource/blob/main/gdb/db_schema_visualization.png]]
+
+** Shortcut
+Take a break.
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/river.jpg]]
