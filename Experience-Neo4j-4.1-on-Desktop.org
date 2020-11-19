@@ -32,8 +32,48 @@ https://neo4j.com/download/
 
 * データベース作成
 
+データベースを作成してみる、下記の画面で「Neu4j Primer Project」のところに
+
+「Add　Database」をクリックすると、データベース作成ガイドラインは表示されます。
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_setup2.png]]
+
+「Create a Local Database」を選択します。
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_create_db1.png]]
 
+無事にDatabaseインスタンスを起動する時、画面は下記のようです。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_create_db_start.png]]
+
+
+エラー対応：
+
+
 * データ操作
+
+サンプルデータを利用して様子を見ましょう。
+
+データベースを作成する。
+
+=use system=
+
+=create database movies=
+
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/create_movies.png]]
+
+関連　Cyber　Query　　
+
+[Movie]オブジェクトの様子を見ましょう。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/movie_matrix_node.png]]
+
+「Person」オブジェクトの様子を見ましょう。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/person_emil_node.png]]
+
+
+
+
+
