@@ -259,9 +259,14 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 
 *** List relationship tpes
 
+=CALL db.relationshipTypes()=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/db_relationship_types.png]]
 
 *** What is related, and how
+
+=CALL db.schema.visualization()=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/db_schema_visualization.png]]
 
 ** Shortcut
