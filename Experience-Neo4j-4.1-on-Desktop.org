@@ -8,6 +8,10 @@ https://neo4j.com/download/
 
 自分の名前、会社名、メールアドレスを入力すると、「Softwareキー」は生成されます。
 
+申込後、すぐに返信されないそうです。
+
+（インストール時、しばらく　キー　の入力のステップをSkipします、メールが来た後再度生成するのは可能です。）
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_create_db_key_gen.png]]
 
 インストールの際に必須ですので、適当に保存してください。
