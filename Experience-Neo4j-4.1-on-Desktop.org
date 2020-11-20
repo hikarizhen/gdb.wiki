@@ -244,9 +244,11 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 *** 例：Tom Hanksの映画をすべて一覧表示します。
 
 =MATCH (tom:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tom,tomHanksMovies=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tom.png]]
 
 =MATCH (tomhahanks:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tomhahanks,tomHanksMovies=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tomhanks.png]]
 
 =tom:Person= と　=tomhahanks:Person= の検索結果は一致です。
@@ -254,20 +256,24 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 =tom=とはノード「Person]のオブジェクト名前と理解すれば良いでしょう。
 
 テーブルの形であれば、下記のようです。
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tomhanks_table.png]]
 
-*** 「Cloud Atlas」の監督は誰ですか？
+*** 例：「Cloud Atlas」の監督は誰ですか？
+
 =MATCH (cloudAtlas {title: "Cloud Atlas"})<-[:DIRECTED]-(directors) RETURN directors.name=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_list.png]]
 
 =MATCH (cloudAtlas {title: "Cloud Atlas"})<-[:DIRECTED]-(directors) RETURN directors=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_object.png]]
 
-*** 「Tom Hanks」の共演者は誰ですか？
+*** 例：「Tom Hanks」の共演者は誰ですか？
+
 =MATCH (tom:Person {name:"Tom Hanks"})-[:ACTED_IN]->(m)<-[:ACTED_IN]-(coActors) RETURN coActors.name=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tom_co-actors.png]]
 
-*** 「Cloud Atlas」の関係者をすべてリストする。
+*** 例：「Cloud Atlas」の関係者をすべてリストする。
+
 =MATCH (people:Person)-[relatedTo]-(:Movie {title: "Cloud Atlas"}) RETURN people.name, Type(relatedTo), relatedTo=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_all.png]]
 
