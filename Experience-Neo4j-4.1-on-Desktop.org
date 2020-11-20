@@ -241,6 +241,21 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 =MATCH (n1)-[r]->(n2) WHERE n1.name = "Carrie-Anne Moss" RETURN r, n1, n2 LIMIT 25=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data_with.png]]
 
+ Tom Hanksの映画をすべて一覧表示します。
+
+=MATCH (tom:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tom,tomHanksMovies=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_tom.png]]
+
+=MATCH (tomhahanks:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tomhahanks,tomHanksMovies=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_tomhanks.png]]
+
+=tom:Person= と　=tomhahanks:Person= の検索結果は一致です。
+
+=tom=とはノード「Person]のオブジェクト名前と理解すれば良いでしょう。
+
+テーブルの形であれば、下記のようです。
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_tomhanks_table.png]]
+
 ** Data Profiling
 *** Count all nodes
 
