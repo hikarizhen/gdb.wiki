@@ -275,7 +275,34 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 *** 例：「Cloud Atlas」の関係者をすべてリストする。
 
 =MATCH (people:Person)-[relatedTo]-(:Movie {title: "Cloud Atlas"}) RETURN people.name, Type(relatedTo), relatedTo=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_all.png]]
+
+** Six Degrees of Kevin Bacon
+「Bacon Path」と呼ばれる最短パスクエリです。
+
+・Variable length patterns
+
+・Built-in shortestPath() algorithm
+
+*** lengthが1
+
+=MATCH (bacon:Person {name:"Tom Hanks"})-[*1..1]-(hollywood)
+RETURN DISTINCT hollywood=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_bacon_deep1.png]]
+
+*** lengthが2
+=MATCH (bacon:Person {name:"Tom Hanks"})-[*1..2]-(hollywood)
+RETURN DISTINCT hollywood=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_bacon_deep2.png]]
+
+*** lengthが4
+=MATCH (bacon:Person {name:"Tom Hanks"})-[*1..2]-(hollywood)
+RETURN DISTINCT hollywood=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_bacon_deep4.png]]
 
 ** Data Profiling
 *** Count all nodes
