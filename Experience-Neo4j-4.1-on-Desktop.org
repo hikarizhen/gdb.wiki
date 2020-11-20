@@ -241,7 +241,7 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 =MATCH (n1)-[r]->(n2) WHERE n1.name = "Carrie-Anne Moss" RETURN r, n1, n2 LIMIT 25=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data_with.png]]
 
- Tom Hanksの映画をすべて一覧表示します。
+*** 例：Tom Hanksの映画をすべて一覧表示します。
 
 =MATCH (tom:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tom,tomHanksMovies=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tom.png]]
@@ -255,6 +255,21 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 
 テーブルの形であれば、下記のようです。
 [[https://github.com/hikarizhen/resource/blob/main/gdb/match_tomhanks_table.png]]
+
+*** 「Cloud Atlas」の監督は誰ですか？
+=MATCH (cloudAtlas {title: "Cloud Atlas"})<-[:DIRECTED]-(directors) RETURN directors.name=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_list.png]]
+
+=MATCH (cloudAtlas {title: "Cloud Atlas"})<-[:DIRECTED]-(directors) RETURN directors=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_object.png]]
+
+*** 「Tom Hanks」の共演者は誰ですか？
+=MATCH (tom:Person {name:"Tom Hanks"})-[:ACTED_IN]->(m)<-[:ACTED_IN]-(coActors) RETURN coActors.name=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_tom_co-actors.png]]
+
+*** 「Cloud Atlas」の関係者をすべてリストする。
+=MATCH (people:Person)-[relatedTo]-(:Movie {title: "Cloud Atlas"}) RETURN people.name, Type(relatedTo), relatedTo=
+[[https://github.com/hikarizhen/resource/blob/main/gdb/match_cloudAtlas_all.png]]
 
 ** Data Profiling
 *** Count all nodes
