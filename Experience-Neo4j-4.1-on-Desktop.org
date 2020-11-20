@@ -336,6 +336,23 @@ RETURN DISTINCT hollywood=
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/db_schema_visualization.png]]
 
+** データをClean up
+
+すべてのデータ、関係を削除する。
+
+=MATCH (n) DETACH DELETE n=
+
+データがあるか確認する。
+
+=MATCH (n) RETURN n=
+
+注意：
+
+1.Nodes can't be deleted if relationships exist
+
+2.Delete both nodes and relationships together
+
+
 ** Shortcut
 Take a break.
 
