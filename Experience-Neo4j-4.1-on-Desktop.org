@@ -232,9 +232,15 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 *** Get some data
 任意データを検索してみる。
 
+[n] - 任意のノード
+
+[r] - 任意のエッジ
+
 =MATCH (n1)-[r]->(n2) RETURN r, n1, n2 LIMIT 25=
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data.png]]
+
+※とりあえず、画面を初期化する際に使える気がします。
 
 検索条件をつく
 
