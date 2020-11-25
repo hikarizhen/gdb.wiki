@@ -247,7 +247,7 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 =MATCH (n1)-[r]->(n2) WHERE n1.name = "Carrie-Anne Moss" RETURN r, n1, n2 LIMIT 25=
 [[https://github.com/hikarizhen/resource/blob/main/gdb/query_some_data_with.png]]
 
-*** 例：Tom Hanksの映画をすべて一覧表示します。
+*** 例：Tom Hanksの映画一覧を表示します。
 
 =MATCH (tom:Person {name: "Tom Hanks"})-[:ACTED_IN]->(tomHanksMovies) RETURN tom,tomHanksMovies=
 
@@ -362,7 +362,9 @@ RETURN DISTINCT hollywood=
 
 * neo4j AppsGallery
 
-neo4jツールは利用可能です。
+[[https://github.com/hikarizhen/resource/blob/main/gdb/open_neo4j_browser.png]]
+
+上記図の「Graph Apps Gallery」を選択し、neo4jツールは利用可能です。
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/neo4jAppsGallery.png]]
 
