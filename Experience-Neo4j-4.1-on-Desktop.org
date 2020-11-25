@@ -291,6 +291,8 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 
 ・Built-in shortestPath() algorithm
 
+[[https://github.com/hikarizhen/resource/blob/main/gdb/baconPath.png]]
+
 *** lengthが1
 
 =MATCH (bacon:Person {name:"Tom Hanks"})-[*1..1]-(hollywood)
@@ -357,6 +359,20 @@ RETURN DISTINCT hollywood=
 1.Nodes can't be deleted if relationships exist
 
 2.Delete both nodes and relationships together
+
+* neo4j AppsGallery
+
+neo4jツールは利用可能です。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/neo4jAppsGallery.png]]
+
+例えば：
+
+DBMSをGDBにインポートツール：
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/ETLToolImportDBS1.png]]
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/ETLToolImportDBS2.png]]
 
 
 ** Shortcut
