@@ -9,7 +9,16 @@ GraphDatabaseはノード、エッジ、プロパティを使用したセマン�
 グラフは，実体のある情報を節点，実体同士の関係を辺で表現することができ，ソーシャルネットワーク や地理情報，Web 文書間リンク情報などのような関係データを表現することができる．
 
 
-■　セマンティッククエリ（ semantic queries ）
+** Graph　とは？
+
+In mathematics, graph theory is the study of graphs, which are mathematical structures used to model pairwise relations between objects.
+
+数学では、グラフ理論はグラフの研究です。
+
+グラフは、オブジェクト間のペアワイズ関係をモデル化するために使用される数学的構造です。
+
+
+** セマンティッククエリ（ semantic queries ）
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/semantics.png]]
 
