@@ -73,7 +73,50 @@ Neo4j
 
 　　　https://neo4j.com/
 
+** Neo4jの案例研究
+
+eBayは、お客さんが商品の検索する方法を改善することを継続的に模索しています。
+
+例：
+
+「My wife and I are going camping in Lake Tahoe next week, we need a tent.」というフレーズに含まれる情報を検討してみます。
+
+ほとんどの検索エンジンが「 tent 」という言葉に反応するだろう。
+
+ただし、場所、温度、テントのサイズ、風景などに関する追加のコンテキストは通常失われます。
+
+しかし、このタイプの特定の情報は、実際には多くの購入決定に情報を提供するものです。
+
+■ソリューション
+
+自然言語理解と人工知能と組わせて買い物客との過去のやり取りを保存、記憶、学習します。
+
+Neo4jは会話型ショッピングシナリオの理解を支援する「probabilistic models」がある。
+
+Neo4jグラフには、商品カタログと、商品を探している間の買い物客のインタラクションの属性の両方が含まれています。
+
+たとえば、買い物客が「茶色のバッグ」を検索すると、eBayアプリは、タイプ、スタイル、ブランド、予算、サイズなど、次に尋ねる詳細を認識します。
+
+アプリケーションは在庫を継続的にチェックして最適なものを探します。 
+
+これは、リアルタイムの意思決定の優れた例です。
+
+■参照URL
+
+https://neo4j.com/blog/machine-learning-on-graphs-ajinkya-kale-senior-applied-researcher-ebay/
+
 
 ** オンライントレニング
 
+■Graph Modeling Guidelines
+
+https://neo4j.com/developer/guide-data-modeling/
+
+■ Cypher Query Language
+
+https://neo4j.com/developer/cypher/
+
+■オンライントレニング
+
 https://neo4j.com/graphacademy/online-training/
+
