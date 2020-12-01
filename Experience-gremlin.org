@@ -111,6 +111,8 @@ neo4jの場合、hello neu4jというサンプルがあります。
 
 例えば：　[Jack says Hello] というサンプルであれば、下記のような感じです。
 
+[[http://tinkerpop.apache.org/docs/current/images/modern-edge-1-to-3-1.png]]
+
 gremlin> graph = TinkerGraph.open()
 
 ==>tinkergraph[vertices:0 edges:0]
@@ -177,3 +179,11 @@ gremlin> g.V(1).out('say').values('content')
 ==>hello gremlin
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/gremlin_sample2.png]]
+
+** Why TinkerPop?
+
+[[http://tinkerpop.apache.org/docs/current/images/provider-integration.png]]
+
+The goal of TinkerPop, as a Graph Computing Framework, is to make it easy for developers to create graph applications by providing APIs and tools that simplify their endeavors.
+
+TinkerPopの目標は、開発者が作業を簡素化するAPIとツールを提供することにより、グラフアプリケーションを簡単に作成できるようにすることです。
