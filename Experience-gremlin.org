@@ -102,7 +102,7 @@ WHERE p1.name = “Jack”
 RETURN p2.name
 
 
-*　サンプル
+* サンプル
 
 neo4jの場合、hello neu4jというサンプルがあります。
 
