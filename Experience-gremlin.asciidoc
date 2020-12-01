@@ -1,0 +1,138 @@
+* TinkerPop
+
+Apacheの「グラフデータベースフレームワーク」プロジェクトです。
+
+※参照URL
+http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
+
+
+
+* gremlin とは
+
+日本語だと「グレムリン」と読んています。
+
+グラフデータベース操作言語です。
+
+http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
+
+* 環境準備
+
+* 
+
+=gremlin.bat=
+
+を起動すると、unsupported major.minor version 52.0　エラーが発生した。
+
+java.lang.unsupportedclassversionerror: org/apache/tinkerpop/gremlin/console/console : unsupported major.minor version 52.0
+
+対応方法：
+
+コンパイルしたJavaプログラムは異なるバージョンのJava環境で実行するかと推察します。
+
+既存の環境は JDK1.7ですので、JDK1.8に切り替える。
+
+Javaバージョンを確認する。
+
+=>java -version=
+
+java version "1.8.0_221"
+
+=>javac -version=
+
+javac 1.8.0_221
+
+再び、｛gremlin_home｝/bin でgremlinを起動する。
+
+=>gremlin.bat=
+
+         \,,,/
+
+         (o o)
+
+-----oOOo-(3)-oOOo-----
+
+plugin activated: tinkerpop.server
+
+plugin activated: tinkerpop.utilities
+
+plugin activated: tinkerpop.tinkergraph
+
+gremlin>
+
+* 試してみる
+
+従来の　「Jackの友達の友達の名前はなんですか」というクエリは下記のようです。
+
+■gremlin
+
+=g.V().has("name","Jack’").out("knows").out("knows").values("name")=
+
+g : Graph インスタンス
+
+V : 頂点 (vertex)
+
+has : Traversal Step 関数　
+
+out : エッジの意味か
+
+[Travesal] 点と点のつながりの経路
+
+[traverse]  走査するとかの意味
+
+[Traversal Step] 経路走査の手順
+
+■RDB
+
+SELECT p2.person_name
+
+FROM people p1
+
+JOIN friend ON (p1.person_id = friend.person_id)
+
+JOIN people p2 ON (p2.person_id = friend.friend_id)
+
+WHERE p1.person_name = ‘Jack’;
+
+■GDB
+
+MATCH (p1:person)-[:FRIEND-WITH]-(p2:person)
+
+WHERE p1.name = “Jack”
+
+RETURN p2.name
+
+
+*　サンプル
+
+neo4jの場合、hello neu4jというサンプルがあります。
+
+例えば：　[Jack says Hello] というサンプルであれば、下記のような感じです。
+
+gremlin> graph = TinkerGraph.open()
+
+==>tinkergraph[vertices:0 edges:0]
+
+「Person」ノードを作成する。
+
+gremlin> v1 = graph.addVertex(T.id, 1, T.label, "person", "name", "Jack", "age", 35)
+
+==>v[1]
+
+「話した内容」ノードを作成する。
+
+gremlin> v2 = graph.addVertex(T.id, 3, T.label, "statement", "content", "hello gremlin")
+
+==>v[3]
+
+
+エッジを作成する。
+
+gremlin> v1.addEdge("say", v2, id, 99, "lang", "jp")
+
+==>e[99][1-say->3]
+
+gremlin>
+
+
+
+
