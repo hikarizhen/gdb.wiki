@@ -158,3 +158,15 @@ gremlin> g.V(1)
 gremlin> g.V(1).values("name")
 
 ==>Jack
+
+※識別子が「1」の頂点のラベルが「say」のエッジを取得します。
+
+gremlin> g.V(1).outE('say')
+
+==>e[99][1-say->3]
+
+※識別子が「1」の頂点のラベルが「say」の内容を取得します
+
+gremlin> g.V(1).out('say').values('content')
+
+==>hello gremlin
