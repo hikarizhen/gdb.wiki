@@ -133,6 +133,28 @@ gremlin> v1.addEdge("say", v2, id, 99, "lang", "jp")
 
 gremlin>
 
+※経路走査
 
+gremlin> g = graph.traversal()
 
+==>graphtraversalsource[tinkergraph[vertices:2 edges:1], standard]
 
+※グラフ内のすべての頂点を取得します。
+
+gremlin> g.V()
+
+==>v[1]
+
+==>v[3]
+
+※識別子が「1」の頂点を取得します。
+
+gremlin> g.V(1)
+
+==>v[1]
+
+※識別子が「1」の頂点のnameプロパティの値を取得します。
+
+gremlin> g.V(1).values("name")
+
+==>Jack
