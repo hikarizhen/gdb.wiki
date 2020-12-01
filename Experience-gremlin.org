@@ -45,6 +45,7 @@ javac 1.8.0_221
 
 再び、｛gremlin_home｝/bin でgremlinを起動する。
 
+
 =>gremlin.bat=
 
          \,,,/
@@ -135,6 +136,8 @@ gremlin> v1.addEdge("say", v2, id, 99, "lang", "jp")
 
 gremlin>
 
+[[http://tinkerpop.apache.org/docs/current/images/gremlin_sample1.png]]
+
 ※経路走査
 
 gremlin> g = graph.traversal()
@@ -172,3 +175,5 @@ gremlin> g.V(1).outE('say')
 gremlin> g.V(1).out('say').values('content')
 
 ==>hello gremlin
+
+[[http://tinkerpop.apache.org/docs/current/images/gremlin_sample2.png]]
