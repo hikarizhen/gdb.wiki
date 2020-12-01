@@ -2,6 +2,8 @@
 
 Apacheの「グラフデータベースフレームワーク」プロジェクトです。
 
+[[http://tinkerpop.apache.org/docs/current/images/gremlin-gym.png]]
+
 ※参照URL
 http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
 
@@ -17,7 +19,7 @@ http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
 
 * 環境準備
 
-* 
+* 試し
 
 =gremlin.bat=
 
