@@ -136,7 +136,7 @@ gremlin> v1.addEdge("say", v2, id, 99, "lang", "jp")
 
 gremlin>
 
-[[http://tinkerpop.apache.org/docs/current/images/gremlin_sample1.png]]
+[[https://github.com/hikarizhen/resource/blob/main/gdb/gremlin_sample1.png]]
 
 ※経路走査
 
@@ -176,4 +176,4 @@ gremlin> g.V(1).out('say').values('content')
 
 ==>hello gremlin
 
-[[http://tinkerpop.apache.org/docs/current/images/gremlin_sample2.png]]
+[[https://github.com/hikarizhen/resource/blob/main/gdb/gremlin_sample2.png]]
