@@ -1,0 +1,8 @@
+* 
+
+https://orientdb.org/docs/3.0.x/fiveminute/java.html
+
+* start 
+
+=SELECT * FROM OUser=
+
