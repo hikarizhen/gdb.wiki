@@ -1,5 +1,7 @@
 * gremlin とは
 
+[[http://tinkerpop.apache.org/docs/current/images/gremlin-gym.png]]
+
 日本語だと「グレムリン」と読んています。
 
 グラフデータベース操作言語です。
@@ -172,8 +174,6 @@ gremlin> g.V(1).out('say').values('content')
 ** Why TinkerPop?
 
 Apacheの「グラフデータベースフレームワーク」プロジェクトです。
-
-[[http://tinkerpop.apache.org/docs/current/images/gremlin-gym.png]]
 
 グラフ計算のためのフレームワークです。
 
