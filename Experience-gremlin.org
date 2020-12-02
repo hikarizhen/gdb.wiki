@@ -195,6 +195,25 @@ TinkerPopの目標は、開発者が作業を簡素化するAPIとツールを�
 
 [[http://tinkerpop.apache.org/docs/current/images/provider-integration.png]]
 
+* Loading Data
+
+A "small" graph, in this context, is one that has fewer than ten million edges.
+
+Wikipedia Vote Network data set, which contains 7,115 vertices and 103,689 edges.
+
+=$ curl -L -O http://snap.stanford.edu/data/wiki-Vote.txt.gz=
+
+=$ gunzip wiki-Vote.txt.gz=
+
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/loadData.png]]
+
+1. 頂点の高速ルックアップを確実にするには、インデックスが必要です。
+
+2. [getOrCreate ] 頂点がすでに存在する場合は頂点を取得します。それ以外の場合は、それを作成します。
+   
+unfold（）の結果をテストすることにより、前のfold（）によって生成された頂点のリストに何かが含まれているかどうかを最初に判断することにより、coalesce（）を巧妙な方法で使用します。
+
 
 ※参照URL
 http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
