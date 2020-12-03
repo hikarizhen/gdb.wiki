@@ -137,10 +137,6 @@ MovieとPersonの関係を定義する。
 =(JoelS)-[:PRODUCED]->(TheMatrix)=
 
 
-=CREATE (Emil:Person {name:"Emil Eifrem", born:1978})=
-
-=CREATE (Emil)-[:ACTED_IN {roles:["Emil"]}]->(TheMatrix)=
-
 データ２
 
 =CREATE (TheMatrixReloaded:Movie {title:'The Matrix Reloaded', released:2003, tagline:'Free your mind'})=
@@ -166,11 +162,11 @@ MovieとPersonの関係を定義する。
 
 関連　Cyber　Query　　
 
-[Movie]オブジェクトの様子を見ましょう。
+[Movie]ノードの様子を見ましょう。
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/movie_matrix_node.png]]
 
-「Person」オブジェクトの様子を見ましょう。
+「Person」ノードの様子を見ましょう。
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/person_emil_node.png]]
 
@@ -226,6 +222,27 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 テキスト視線から見る
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/helloworld_text.png]]
+
+*** 【質問１】なぜテキスト視線見たら、rのところは｛｝
+[[https://github.com/hikarizhen/resource/blob/main/gdb/relation_text_test.png]]
+
+=CREATE (database:Database {name:"Neo4j"})-[r:SAYS{lang:['English']}]->(message_en:Message {name:"Hello World!"}) RETURN database, message_en, r=
+
+エッジのプロパティが有ったら、rのところは　{"lang":["English"]}　と表示されます。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/relation_text_test2.png]]
+
+=CREATE (database:Database {name:"Neo4j"})-[r:SAYS{lang:['JP']}]->(message_jp:Message {name:"こんにちは!"}) RETURN database, message_jp, r=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/relation_text_test3.png]]
+
+*** 【質問２】同じ名前のノードを作成したら、どうなるか
+
+上記の　database:Database {name:"Neo4j"}　の名前で複数を作成できました。
+
+つまり、IDでノードを管理していることをわかりました。
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/relation_text_test4.png]]
 
 
 ** Basic Queries
