@@ -57,6 +57,7 @@ http://localhost:2480/studio/index.html#/
 ** ノード作成
 
 例：
+
 =CREATE VERTEX Author CONTENT { "name" : "フレデリック・ショパン", "desc" : "ピアノの詩人" }=
 
 =CREATE VERTEX Knowledge CONTENT { "name" : "ハ長調", "desc" : "ハ長調（ハちょうちょう）は、西洋音楽における調のひとつで、ハ (C) 音を主音とする長調である。" }=
