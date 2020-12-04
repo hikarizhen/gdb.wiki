@@ -244,6 +244,20 @@ Neo4jのブラウザでデータの中身は見える、なおサンプルがあ
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/relation_text_test4.png]]
 
+*** 更新処理
+
+=MATCH (n:Message{name:'Hello World!'})=
+=WITH n, n {.*} as snapshot=
+=SET n.name = 'I am neo4j'=
+=RETURN snapshot=
+
+更新前
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_before_update.png]]
+
+更新後
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/neu4j_after_update.png]]
 
 ** Basic Queries
 *** Get some data
