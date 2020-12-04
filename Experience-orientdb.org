@@ -56,6 +56,14 @@ http://localhost:2480/studio/index.html#/
 
 ** ノード作成
 
+=CREATE VERTEX Author CONTENT { "name" : "フレデリック・ショパン", "desc" : "ピアノの詩人" }=
+
+=CREATE VERTEX Works CONTENT { "name" : "12の練習曲", "desc" : "ピアノのための練習曲の中で最も有名なものの一つ。全27曲ある。練習曲ではあるが音楽的にも完成された作品であり、演奏会でも取り上げられることが多い。" }=
+
+=CREATE VERTEX Knowledge CONTENT { "name" : "ハ長調", "desc" : "ハ長調（ハちょうちょう）は、西洋音楽における調のひとつで、ハ (C) 音を主音とする長調である。" }=
+
+=CREATE VERTEX Knowledge CONTENT { "name" : "イ短調", "desc" : "イ短調（イたんちょう）は、西洋音楽における調のひとつで、イ (A) 音を主音とする短調である。 は半音を示す。" }=
+
 [[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_sql_insert.png]]
 
 ** エッジ作成
