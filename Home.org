@@ -1,6 +1,6 @@
 Welcome to the gdb wiki!
 
-1. [[https://github.com/hikarizhen/gdb/wiki/graph-database-(GDB)-とは][graph-database-(GDB)-とは]]
+1. [[https://github.com/hikarizhen/gdb/wiki/graph-database-(GDB)-とは][graph-databaseとは]]
 
 1. [[https://github.com/hikarizhen/gdb/wiki/Experience-Neo4j-4.1-on-Mac][Experience-Neo4j-4.1-on-Mac]]
 
