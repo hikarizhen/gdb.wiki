@@ -1,12 +1,71 @@
-* 
+* orentdb とは
+
+公式サイト：https://www.orientdb.org/
+
+OrientDBは、Javaで記述されたオープンソースのNoSQLデータベース管理システムです。
+
+これは、グラフ、ドキュメント、キー/値、およびオブジェクトモデルをサポートするマルチモデルデータベースですが、関係は、レコード間の直接接続を持つグラフデータベースのように管理されます。
+
+使用言語： Java
+
+プラットフォーム： Java Platform, Standard Edition
+
+ライセンス： Apache 2 License
+
+デベロッパー： Orient Technologies LTD
+
+安定版リリース： 3.1.0 / 2020年6月1日
 
 https://orientdb.org/docs/3.0.x/fiveminute/java.html
 
-* start 
+* インストール
+
+** 入手箇所
+
+https://www.orientdb.org/download
+
+ダウンロードした　orientdb-3.1.5.zip を解凍し、環境のpathに{orientdb_home}/binを追加する。
+
+** 起動
+
+{orientdb_home}\bin>server.bat
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_start.png]]
+
+OrientDBにアクセス
+
 http://localhost:2480/studio/index.html#/
 
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_server_1.png]]
+
+
+
+** データベース作成
+
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_createdb.png]]
+
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_create_properties.png]]
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_properties.png]]
+
+* SQL
 
 =SELECT * FROM OUser=
+
+** ノード作成
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_sql_insert.png]]
+
+** エッジ作成
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_sql_insert.png]]
+
+** 検索処理
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_sql_insert.png]]
+
 
 * Refer
 
