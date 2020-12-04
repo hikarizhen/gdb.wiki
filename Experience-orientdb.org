@@ -105,6 +105,37 @@ http://orientdb.com/docs/2.2.x/SQL-Create-Edge.html
 
 [[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_graph_view_edit.png]]
 
+
+* Geometry Data
+
+OrientDB supports the following Geometry objects :
+
+1. Point
+1. Line
+1. Polygon
+1. MultiPoint
+1. MultiLine
+1. MultiPolygon
+1. Geometry Collections
+
+OrientDB stores those objects like embedded documents with special classes. The module creates abstract classes that represent each Geometry object type, and those classes can be embedded in user defined classes to provide geospatial information.
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_restaurant_embedded.png]]
+
+
+経緯情報を付きのレストランクラス
+
+=CREATE class Restaurant=
+
+=CREATE PROPERTY Restaurant.name STRING=
+
+=CREATE PROPERTY Restaurant.location EMBEDDED OPoint=
+
+=INSERT INTO  Restaurant SET name = 'Dar Poeta', location = {"@class": "OPoint","coordinates" : [12.4684635,41.8914114]}=
+
+[[https://github.com/hikarizhen/resource/blob/main/gdb/orientdb_restaurant_insert.png]]
+
+
 * JAVAとの連携
 
 
