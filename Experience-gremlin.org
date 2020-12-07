@@ -6,11 +6,44 @@
 
 グラフデータベース操作言語です。
 
-http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
+* インストール
 
-* 環境準備
+入手：
 
-* 試し
+https://www.apache.org/dyn/closer.lua/tinkerpop/3.4.8/apache-tinkerpop-gremlin-console-3.4.8-bin.zip
+
+apache-tinkerpop-gremlin-console-3.4.8-bin.zipをダウンロードして解凍します。
+
+Linux:
+
+=$ unzip apache-tinkerpop-gremlin-console-3.4.8-bin.zip=
+
+Windows:
+
+=>cd apache-tinkerpop-gremlin-console-3.4.8=
+
+=>cd bin =
+
+=$ gremlin.bat=
+
+         \,,,/
+
+         (o o)
+
+-----oOOo-(3)-oOOo-----
+
+plugin activated: tinkerpop.server
+
+plugin activated: tinkerpop.utilities
+
+plugin activated: tinkerpop.tinkergraph
+
+gremlin>
+
+
+** 起動時エラーの対応
+
+ローカル環境はJava8とJava7を同時に持っているため、下記のエラーが発生したそうです。
 
 =gremlin.bat=
 
@@ -23,6 +56,10 @@ java.lang.unsupportedclassversionerror: org/apache/tinkerpop/gremlin/console/con
 コンパイルしたJavaプログラムは異なるバージョンのJava環境で実行するかと推察します。
 
 既存の環境は JDK1.7ですので、JDK1.8に切り替える。
+
+・Pathの改修
+
+・JAVA_HOMEの変更
 
 Javaバージョンを確認する。
 
