@@ -8,6 +8,10 @@
 
 * インストール
 
+環境：
+
+Windows10　Enterprise
+
 入手：
 
 https://www.apache.org/dyn/closer.lua/tinkerpop/3.4.8/apache-tinkerpop-gremlin-console-3.4.8-bin.zip
@@ -20,11 +24,11 @@ Linux:
 
 Windows:
 
-=>cd apache-tinkerpop-gremlin-console-3.4.8=
+=cd apache-tinkerpop-gremlin-console-3.4.8=
 
-=>cd bin =
+=cd bin=
 
-=$ gremlin.bat=
+=gremlin.bat=
 
          \,,,/
 
