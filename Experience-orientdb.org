@@ -140,7 +140,39 @@ OrientDB stores those objects like embedded documents with special classes. The 
 * JAVAとの連携
 
 
+* メリット
+** Javaで構築され
 
+基本的にはプラットフォームに依存せずに環境を構築できる。
+
+使用するメモリサイズなどもVMで調整ができる。
+
+** Gremlinが使える
+
+グラフDBを標準的に扱うためのApache TinkerPop Gremlinに対応しているので、ほかのグラフDBと同じインターフェースを使って実装が可能。
+
+
+** データ操作するためのAPIが豊富
+
+http://orientdb.com/docs/3.0.x/apis-and-drivers/
+
+** Dockerがある
+
+Dockerが用意されている。
+https://hub.docker.com/r/library/orientdb/
+
+* デメリット
+
+** コミットしたデータは登録できない
+
+（検証しません）
+
+
+** 悲観ロックできない
+
+RDBMSなどであるようなSELECT FOR UPDATEみたいな機能は実装されていない(TODOにはなっている)。
+
+悲観ロックできないので、トランザクション単位でのロックが難しく、処理フローなどを考慮しておかないと不整合が起きやすいかもしれないです。
 
 * Refer
 
